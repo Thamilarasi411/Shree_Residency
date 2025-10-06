@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aboutus-Shree Residency</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+</head>
+
+<style>
+    body {
+      background: #f8f9fa;
+      font-family: sans-serif;
+    }
+    .nav-link:hover {
+      border-bottom: 5px solid #e0e097;
+      background-color: #FFC000;
+      color: #e4e473;
+      border-radius: 5px;
+    }
+
+    .hero-section {
+        background: url('banner.jpg') no-repeat center center/cover;
+        color: white;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        position: relative;
+    }
+
+    .hero-section::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 1;
+    }
+
+    .facilities-icon {
+        font-size: 40px;
+        color: #d4af37;
+        margin-bottom: 15px;
+    }
+
+    .premium-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50px;
+        background-color:#FFC000 ;
+        padding-top: 15px;
+        transition: transform 0.3s ease;
+    }
+
+    .premium-icon:hover {
+        transform: scale(1.1);
+    }
+
+
+    footer {
+        background: #2c3e50;
+        color: #fff;
+        padding: 30px 0;
+    }
+
+    footer a {
+        color: #f1f1f1;
+        text-decoration: none;
+    }
+
+    footer a:hover {
+        text-decoration: underline;
+    }
+
+    .scroll-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+       background-color: #FFC000;
+        color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        font-size: 24px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .scroll-to-top:hover {
+        cursor: pointer;
+    }
+    .gallery-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .gallery-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .gallery-card:hover .gallery-img {
+      transform: scale(1.1); 
+    }
+   
+    .gallery-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+    .gallery-card:hover .gallery-overlay {
+      opacity: 1;
+    }
+</style>
+</head>
+
+<body>
+    <div id="top"></div>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand " href="#"><span>👑</span> Shree Residency</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link " href="Aboutus.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Restaurant.html">Restaurant</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="display-4 fw-bold">About us</h1>
+            <p class="lead">Experience luxury and commitment to excellence</p>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="fw-bold">Welcome to Shree Residency</h2>
+                    <p>Shree Residency is nestled in the spiritual town of Tiruvannamalai,
+                        footsteps away from the sacred Arunachala hills. We combine comfort
+                        with elegance, offering thoughtfully designed rooms and warm
+                        hospitality.</p>
+                    <p>Our hotel stands as a beacon of luxury in this holy city, where ancient traditions meet
+                        modern comforts. Whether you're on a spiritual journey, business trip, or family vacation,
+                        we provide an oasis of tranquility that rejuvenates your body and soul.</p>
+                    <p>
+                        With years of experience in hospitality, we understand what makes a stay truly
+                        memorable. Every detail, from our elegantly appointed rooms to our attentive service, is
+                        designed to exceed your expectations.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <img src="view.jpg" class="img-fluid rounded shadow" alt="hotel">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="facilities py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Our World-Class Facilities</h2>
+            <p>Experience luxury through our comprehensive amenties</p>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="p-4 border rounded shadow-sm bg-white">
+                        <div class="icon"></div>
+                        <i class="fa-solid fa-mug-hot premium-icon"></i>
+                        <h5>Complimentary Breakfast</h5>
+                        <p>Start your day with a delicious and healthy complimentary breakfast.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded shadow-sm bg-white">
+                        <div class="icon"></div>
+                        <i class="fa-solid fa-wifi premium-icon"></i>
+                        <h5>High-Speed WiFi</h5>
+                        <p>Stay connected with complimentary high-speed internet in all rooms & public areas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded shadow-sm bg-white">
+                        <div class="icon"></div>
+                        <i class="fa-solid fa-fan premium-icon"></i>
+                        <h5>Air-Conditioned Rooms</h5>
+                        <p>Relax in our fully air-conditioned rooms for ultimate comfort.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded shadow-sm bg-white">
+                        <div class="icon"></div>
+                        <i class="fa-solid fa-bell-concierge premium-icon"></i>
+
+                        <h5>24/7 Front Desk</h5>
+                        <p>Our dedicated staff is available 24/7 to assist with your needs.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded shadow-sm bg-white">
+                        <div class="icon"></div>
+                        <i class="fa-solid fa-car premium-icon"></i>
+
+                        <h5>Parking Facility</h5>
+                        <p>Secure parking facilities available for all guests.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded shadow-sm bg-white">
+                        <div class="icon"></div>
+                        <i class="fa-solid fa-spoon premium-icon"></i>
+                        <h5>Pure Veg Restaurant</h5>
+                        <p>Enjoy delicious and hygienic vegetarian meals at our in-house restaurant.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="py-5">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-3">Our Vision</h2>
+            <p>To provide a serene and unique stay for devotees, travelers, and families visiting the divine
+                Tiruvannamalai.</p>
+            <p>We believe that hospitality is not just about providing accommodation; it's about creating experiences
+                that touch the heart
+                and soul. Our vision extends beyond mere service to crafting memories that our guests cherish long after
+                their stay.</p>
+            <p>In the sacred environment of Tiruvannamalai, we aim to be more than just a hotel – we aspire to be your
+                spiritual home
+                away from home, where comfort meets consciousness, and luxury aligns with simplicity.</p>
+        </div>
+    </section>
+.
+    <!-- Gallery Section-->
+    <div class="container py-5">
+  <h2 class="text-center mb-4">Our Hotel Gallery</h2>
+  <div class="row g-4">
+    <div class="col-md-4 col-sm-6">
+      <div class="gallery-card">
+        <img src="d1.JPG" class="gallery-img" alt="Room 1">
+        <div class="gallery-overlay">Luxury Room</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="gallery-card">
+        <img src="dde.jpg" class="gallery-img" alt="Restaurant">
+        <div class="gallery-overlay">Fine Dining</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="gallery-card">
+        <img src="double.JPG" class="gallery-img" alt="Dining Area">
+        <div class="gallery-overlay">Elegant Hall</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="gallery-card">
+        <img src="drr.JPG" class="gallery-img" alt="Swimming Pool">
+        <div class="gallery-overlay">Annamalai Hill view</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="gallery-card">
+        <img src="d1.JPG" class="gallery-img" alt="Room 2">
+        <div class="gallery-overlay">Deluxe Room</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="gallery-card">
+        <img src="78.jpg" class="gallery-img" alt="Beach View">
+        <div class="gallery-overlay">Beach View</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Footer -->
+    <footer class="text-light pt-5 pb-3" style="background-color: #1f3a56;">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Hotel Info -->
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-crown text-warning"></i> Shree Residency
+                    </h5>
+                    <p>Your home in the divine land of Tiruvannamalai.<br>
+                        Experience luxury, comfort, and spiritual serenity.</p>
+                    <!-- Social Icons -->
+                    <div class="d-flex gap-3">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Booking</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Restaurant</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Contact Info</h5>
+                    <p class="mb-1"><i class="fas fa-map-marker-alt fa-sm text-warning"></i> 779, Kizh Arunai Deepam
+                        Nagar, Pallikondapattu Road, Tiruvannamalai – 606611.</p>
+                    <p class="mb-1"> <i class="fas fa-phone-alt fa-sm text-warning"></i>G.K.Kumar, Owner +918925926006
+                    </p>
+                    <p> <i class="fas fa-envelope fa-sm text-warning"></i> info@shreeresidency.com</p>
+                </div>
+
+                <!-- Facilities -->
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Facilities</h5>
+                    <ul class="list-unstyled">
+                        <li> <i class="fas fa-check fa-sm text-warning"></i>Free Breakfast</li>
+                        <li> <i class="fas fa-check fa-sm text-warning"></i> Free WiFi</li>
+                        <li> <i class="fas fa-check fa-sm text-warning"></i> TV</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <hr class="border-light mt-4">
+            <div class="text-center small">
+                © 2025 Shree Residency. All rights reserved. | Designed by Techzen Tech
+            </div>
+        </div>
+    </footer>
+    <a href="#top" class="scroll-to-top">↑</a>
+    <!-- Bootstrap JS -->
+
+
+    <script src="js/bootstrap.min.js"></script>
+</body>
+
+</html>

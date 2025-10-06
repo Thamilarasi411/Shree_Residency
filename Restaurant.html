@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant-Shree Residency</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/fontawesome.min.css">
+</head>
+<style>
+  body {
+    font-family: sans-serif;
+  }
+
+  .hero-section {
+    background: url('banner.jpg') no-repeat center center/cover;
+    color: white;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+  }
+
+  .hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  .nav-link:hover {
+    border-bottom: 5px solid #e0e097;
+    background-color: #FFC000;
+    color: #e4e473;
+    border-radius: 5px;
+  }
+
+  .features-section {
+    background-color: #f9f9e6;
+    padding: 60px 0;
+  }
+
+  .feature-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    height: 200px;
+  }
+
+  .feature-card i {
+    font-size: 2rem;
+    color: #ffc107;
+    margin-bottom: 15px;
+  }
+
+  /* Menu Cards */
+  .menu-section {
+    padding: 60px 0;
+  }
+
+  .menu-card img {
+    height: 180px;
+    object-fit: cover;
+    border-top-left-radius: .5rem;
+    border-top-right-radius: .5rem;
+  }
+
+  .dining-section {
+    background-color: #f9f9e6;
+    padding: 60px 0;
+  }
+
+  .dining-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    height: 200px;
+  }
+
+  .dining-card i {
+    font-size: 2rem;
+    color: #d4a017;
+    margin-bottom: 15px;
+
+  }
+
+  .dining-card h5 {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+
+  .hr {
+    color: #ffc107;
+  }
+
+  .scroll-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #FFC000;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+
+  .scroll-to-top:hover {
+    cursor: pointer;
+  }
+
+  .premium-icon {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s ease;
+  }
+
+  .premium-icon:hover {
+    transform: scale(1.1);
+  }
+</style>
+</head>
+
+<body>
+  <div id="top"></div>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <span>👑</span> Shree Residency
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Aboutus.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="Restaurant.html">Restaurant</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="display-4 fw-bold">Pure Veg Restaurant</h1>
+      <p class="lead">Savor authentic vegetarian delicacies</p>
+    </div>
+  </section>
+
+  <!-- Content Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h2 class="fw-bold mb-3">Wholesome Vegetarian Dining</h2>
+          <p>
+            Enjoy wholesome and delicious vegetarian meals at our in-house restaurant.
+            With a focus on fresh, locally-sourced produce, our chefs prepare South Indian and North Indian delicacies.
+          </p>
+          <p>
+            Our restaurant welcomes both our in-house guests and external diners,
+            offering a warm and inviting ambiance ideal for family meals, casual dining, or corporate gatherings.
+          </p>
+          <p>
+            Whether you are seeking a culinary adventure of authentic South Indian flavors,
+            or prefer classic North Indian platters, our restaurant has something to please everyone.
+          </p>
+        </div>
+        <div class="col-lg-5">
+          <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80"
+            class="img-fluid rounded shadow" alt="Restaurant Dining">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Restaurant Features -->
+  <section class="features-section">
+    <div class="container text-center">
+      <h2 class="mb-3">Restaurant Features</h2>
+      <p class="text-muted mb-5">Experience dining excellence with our premium features</p>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="feature-card">
+            <i class="fas fa-leaf"></i>
+            <h5>100% Pure Vegetarian</h5>
+            <p>Delicious vegetarian meals for all age groups.prepared meals with rich flavors</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="feature-card">
+            <i class="fas fa-utensils"></i>
+            <h5>Freshly Cooked Meals</h5>
+            <p>Authentic and freshly prepared meals with rich flavors.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="feature-card">
+            <i class="fas fa-chair"></i>
+            <h5>Spacious Dining Hall</h5>
+            <p>Comfortable seating for families ,friends , groups,collegues.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="feature-card">
+            <i class="fas fa-mug-hot"></i>
+            <h5> Breakfast Buffet</h5>
+            <p>Start your day with a wholesome and energizing buffet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Highlights -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-1">Menu Highlights</h2>
+      <p class="text-center text-muted mb-4">Signature dishes from our kitchen</p>
+
+      <div class="row g-4">
+        <!-- South Indian Breakfast -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="r5.jpg" class="card-img-top object-fit-cover" style="height:220px" alt="South Indian Breakfast">
+            <div class="card-body">
+              <h5 class="card-title mb-2">South Indian Breakfast</h5>
+              <p class="card-text text-secondary small ">
+                Traditional breakfast items including Idli, Dosa, Vada, and Pongal with authentic chutneys and sambar.
+              </p>
+              <ul class="list-unstyled small">
+                <li>• Idli &amp; Vada</li>
+                <hr class="hr">
+
+                <li>• Masala Dosa</li>
+                <hr class="hr">
+
+                <li>• Pongal</li>
+                <hr class="hr">
+
+                <li>• Filter Coffee</li>
+                <hr class="hr">
+
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- North Indian Delicacies -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="dhosa.jpg" class="card-img-top object-fit-cover" style="height:220px"
+              alt="North Indian Delicacies">
+            <div class="card-body">
+              <h5 class="card-title mb-2">North Indian Delicacies</h5>
+              <p class="card-text text-secondary small mb-3">
+                Aromatic dishes featuring fresh chapatis, flavorful curries, and traditional preparations.
+              </p>
+              <ul class="list-unstyled small mb-0">
+                <li>• Chole &amp; Poori</li>
+                <hr class="hr">
+
+                <li>• Paneer Dishes</li>
+                <hr class="hr">
+
+                <li>• Dal Tadka</li>
+                <hr class="hr">
+
+                <li>• Jeera Rice</li>
+                <hr class="hr">
+
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Traditional Thali -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="r6.jpg" class="card-img-top object-fit-cover" style="height:220px" alt="Traditional Thali">
+            <div class="card-body">
+              <h5 class="card-title mb-2">Traditional Thali</h5>
+              <p class="card-text text-secondary small mb-3">
+                Complete vegetarian meal served on banana leaf with variety of curries, rice, and accompaniments.
+              </p>
+              <ul class="list-unstyled small mb-0">
+                <li>• Veg Thali</li>
+                <hr class="hr">
+
+                <li>• Sambar &amp; Rasam</li>
+                <hr class="hr">
+
+                <li>• Seasonal Vegetables</li>
+                <hr class="hr">
+
+                <li>• Fresh Buttermilk</li>
+                <hr class="hr">
+
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fresh Beverages -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="r1.jpg" class="card-img-top object-fit-cover" style="height:220px" alt="Fresh Beverages">
+            <div class="card-body">
+              <h5 class="card-title mb-2">Fresh Beverages</h5>
+              <p class="card-text text-secondary small mb-3">
+                Refreshing drinks and beverages made from fresh ingredients.
+              </p>
+              <ul class="list-unstyled small mb-0">
+                <li>• Fresh Fruit Juices</li>
+                <hr class="hr">
+
+                <li>• Lassi &amp; Buttermilk</li>
+                <hr class="hr">
+
+                <li>• Herbal Teas</li>
+                <hr class="hr">
+
+                <li>• Traditional Coolers</li>
+                <hr class="hr">
+
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Snacks & Sweets -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="r2.jpg" class="card-img-top object-fit-cover" style="height:220px" alt="Snacks and Sweets">
+            <div class="card-body">
+              <h5 class="card-title mb-2">Snacks &amp; Sweets</h5>
+              <p class="card-text text-secondary small mb-3">
+                Traditional savories and desserts prepared fresh daily in our kitchen.
+              </p>
+              <ul class="list-unstyled small mb-0">
+                <li>• Jalebi</li>
+                <hr class="hr">
+
+                <li>• Samosa</li>
+                <hr class="hr">
+
+                <li>• Traditional Snacks</li>
+
+                <hr class="hr">
+
+                <li>• Seasonal Sweets</li>
+                <hr class="hr">
+
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chef's Specials -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="r3.jpg" class="card-img-top object-fit-cover" style="height:220px" alt="Chef's Specials">
+            <div class="card-body">
+              <h5 class="card-title mb-2">Chef’s Specials</h5>
+              <p class="card-text text-secondary small mb-3">
+                Unique dishes and regional specialties crafted by our experienced chefs.
+              </p>
+              <ul class="list-unstyled small mb-0">
+                <li>• Regional Specialties</li>
+                <hr class="hr">
+                <li>• Chef’s Recommendations</li>
+                <hr class="hr">
+
+                <li>• Seasonal Delights</li>
+                <hr class="hr">
+
+                <li>• Festival Specials</li>
+                <hr class="hr">
+
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Dining Hours Section -->
+  <section class="dining-section">
+    <div class="container text-center">
+      <h2 class="mb-4">Dining Hours</h2>
+      <div class="row g-4 justify-content-center">
+        <!-- Breakfast -->
+        <div class="col-md-4">
+          <div class="dining-card">
+            <i class="fas fa-sun premium-icon"></i>
+            <h5>Breakfast</h5>
+            <p class="mb-1">7:00 AM - 10:00 AM</p>
+            <small class="text-muted">Complimentary buffet for hotel guests</small>
+          </div>
+        </div>
+        <!-- Lunch -->
+        <div class="col-md-4">
+          <div class="dining-card">
+            <i class="fas fa-cloud-sun premium-icon"></i>
+            <h5>Lunch</h5>
+            <p class="mb-1">12:00 PM - 3:00 PM</p>
+            <small class="text-muted">Traditional thali and à la carte options</small>
+          </div>
+        </div>
+        <!-- Dinner -->
+        <div class="col-md-4">
+          <div class="dining-card">
+            <i class="fas fa-moon premium-icon"></i>
+            <h5>Dinner</h5>
+            <p class="mb-1">7:00 PM - 10:00 PM</p>
+            <small class="text-muted">Full menu with regional specialties</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="text-light pt-5 pb-3" style="background-color: #1f3a56;">
+    <div class="container">
+      <div class="row gy-4">
+
+        <!-- Hotel Info -->
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">
+            <i class="bi bi-crown text-warning"></i> Shree Residency
+          </h5>
+          <p>Your home in the divine land of Tiruvannamalai.<br>
+            Experience luxury, comfort, and spiritual serenity.</p>
+          <!-- Social Icons -->
+          <div class="d-flex gap-3">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-light text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Booking</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Restaurant</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Contact Info</h5>
+          <p class="mb-1"><i class="fas fa-map-marker-alt fa-sm text-warning"></i> 779, Kizh Arunai Deepam Nagar,
+            Pallikondapattu Road, Tiruvannamalai – 606611.</p>
+          <p class="mb-1"> <i class="fas fa-phone-alt fa-sm text-warning"></i> G.K.Kumar, Owner +918925926006</p>
+          <p> <i class="fas fa-envelope fa-sm text-warning"></i> info@shreeresidency.com</p>
+        </div>
+
+        <!-- Facilities -->
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Facilities</h5>
+          <ul class="list-unstyled">
+            <li> <i class="fas fa-check fa-sm text-warning"></i>Free Breakfast</li>
+            <li> <i class="fas fa-check fa-sm text-warning"></i> Free WiFi</li>
+            <li> <i class="fas fa-check fa-sm text-warning"></i> TV</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <hr class="border-light mt-4">
+      <div class="text-center small">
+        © 2025 Shree Residency. All rights reserved. | Designed by Techzen Tech
+      </div>
+    </div>
+  </footer>
+
+  <a href="#top" class="scroll-to-top">↑</a>
+
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.min.js"></script>
+
+</body>
+
+</html>

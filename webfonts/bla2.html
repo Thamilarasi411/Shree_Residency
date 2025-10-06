@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking-Shree Residency</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/fontawesome.min.css">
+  <style>
+    body {
+      background: #f8f9fa;
+      font-family: sans-serif;
+    }
+
+    .hero-section {
+      background: url('banner.jpg') no-repeat center center/cover;
+      color: white;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-section::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .room-card {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .room-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .bg-section {
+      background-color: #f5f5dc;
+    }
+
+    .badge-custom {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+    }
+
+    .button-icon {
+      width: 140px;
+      height: 40px;
+      background-color: rgba(245, 245, 220, 1);
+      border: none;
+      color: lightgray;
+    }
+
+    .price {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #c59d5f;
+    }
+
+    .book-btn {
+      background: #f5f5dc;
+      border: none;
+      width: 100%;
+      font-weight: bold;
+    }
+
+    .scroll-to-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #D4AF37 0%, #F7EF8A 100%);
+      color: black;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 24px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .scroll-to-top:hover {
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="top"></div>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#"> <span>👑</span>Shree Residency</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Restaurant</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="display-4 fw-bold">Room Booking</h1>
+      <p class="lead">Choose from our luxurious accommodations</p>
+    </div>
+  </section>
+
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Rooms and Pricing Details </h2>
+      <p class="text-muted">Total Number of Rooms and Units Available </p>
+    </div>
+    <div class="row g-4">
+
+      <!-- Room Card Example -->
+      <div class="col-md-4">
+        <div class="card room-card position-relative">
+          <span class="badge bg-warning text-dark badge-custom">2 Rooms Available</span>
+          <img src="d1.JPG" class="card-img-top" alt="Room">
+          <div class="card-body">
+            <h5 class="card-title">Standard</h5>
+            <p class="text-muted"><i class="bi bi-rulers"></i> aprox 12x15 ft</p>
+            <p>Comfortable and elegant with all essential amenities for a pleasant stay.</p>
+            <div class="d-flex justify-content-center flex-wrap mb-2">
+              <button class="badge bg-light text-dark m-1 button-icon"><i class="bi bi-people"></i> 2 persons</button>
+              <button class="badge bg-light text-dark m-1 button-icon"><i class="bi bi-bed"></i> Queen size</button>
+              <button class="badge bg-light text-dark m-1 button-icon"><i class="bi bi-wind"></i> AC</button>
+              <button class="badge bg-light text-dark m-1 button-icon"><i class="bi bi-wifi"></i> WiFi</button>
+            </div>
+            <p class="price">₹2,500 / night</p>
+            <button class="btn book-btn" data-bs-toggle="modal" data-bs-target="#bookingModal1">BOOK NOW</button>
+          </div>
+        </div>
+
+        <!-- Modal -->
+        <div class="modal fade" id="bookingModal1" tabindex="-1" aria-labelledby="bookingModalLabel1" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title" id="bookingModalLabel1">Book Standard Room</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <form>
+                  <div class="mb-3">
+                    <label for="name1" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name1" required>
+                  </div>
+                  <div class="mb-3">
+                    <label for="email1" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email1" required>
+                  </div>
+                  <div class="mb-3">
+                    <label for="date1" class="form-label">Check-in Date</label>
+                    <input type="date" class="form-control" id="date1" required>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Confirm Booking</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Repeat similar card + modal structure for other rooms with unique modal IDs -->
+    </div>
+  </div>
+
+  <!-- Booking Information Section -->
+  <section class="py-5" style="background-color:rgba(245,245,220,1);">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">Booking Information</h2>
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-md-4">
+          <div class="card shadow-sm rounded-4 text-center p-4 h-100">
+            <div class="card-body">
+              <div class="mb-3">
+                <i class="fa-solid fa-check-to-slot"></i>
+              </div>
+              <h5 class="fw-bold">Check-in / Check-out</h5>
+              <p class="mb-1">Check-in: 12:00 PM</p>
+              <p>Check-out: 11:00 AM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow-sm rounded-4 text-center p-4 h-100">
+            <div class="card-body">
+              <div class="mb-3">
+                <i class="fa-solid fa-ban large"></i>
+              </div>
+              <h5 class="fw-bold">Cancellation</h5>
+              <p class="mb-1">Free cancellation</p>
+              <p>24 hours before check-in</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow-sm rounded-4 text-center p-4 h-100">
+            <div class="card-body">
+              <div class="mb-3">
+                <i class="fa-solid fa-credit-card"></i>
+              </div>
+              <h5 class="fw-bold">Payment</h5>
+              <p class="mb-1">Pay at hotel</p>
+              <p>Online payment accepted</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="text-light pt-5 pb-3" style="background-color: #1f3a56;">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3"><i class="bi bi-crown text-warning"></i> <span>👑</span>Shree Residency</h5>
+          <p>Your home in the divine land of Tiruvannamalai.<br> Experience luxury, comfort, and spiritual serenity.</p>
+          <div class="d-flex gap-3">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-light text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Booking</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Restaurant</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Contact Info</h5>
+          <p class="mb-1"><i class="fas fa-map-marker-alt fa-sm text-warning"></i>779, Kizh Arunai Deepam Nagar, Pallikondapattu Road, Tiruvannamalai – 606611.</p>
+          <p class="mb-1"><i class="fas fa-phone-alt fa-sm text-warning"></i> G.K.Kumar, Owner +918925926006</p>
+          <p><i class="fas fa-envelope fa-sm text-warning"></i> info@shreeresidency.com</p>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Facilities</h5>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-check fa-sm text-warning"></i> Free Breakfast</li>
+            <li><i class="fas fa-check fa-sm text-warning"></i> Free WiFi</li>
+            <li><i class="fas fa-check fa-sm text-warning"></i> Tv</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-light mt-4">
+      <div class="text-center small">
+        © 2025 Shree Residency. All rights reserved. | Designed by Techzen Tech
+      </div>
+    </div>
+  </footer>
+  <a href="#top" class="scroll-to-top">↑</a>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

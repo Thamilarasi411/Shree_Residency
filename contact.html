@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us - Shree Residency</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f8f9fa;
+      font-family: sans-serif;
+    }
+
+    .nav-link:hover {
+      border-bottom: 5px solid #e0e097;
+      background-color: #FFC000;
+      color: #e4e473;
+      border-radius: 5px;
+    }
+
+    .hero-section {
+      background: url('banner.jpg') no-repeat center center/cover;
+      color: white;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .contact-section {
+      margin: 40px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-item {
+      margin-bottom: 20px;
+    }
+
+    .contact-icon {
+      font-size: 24px;
+      color: goldenrod;
+      margin-right: 10px;
+    }
+
+    .premium-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: #FFC000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-section::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn-icon {
+      background-color: #f5f5dc;
+    }
+
+    .btn-call {
+      background-color: #f5f5dc;
+      transition: background-color 0.5s ease, color 0.5s ease;
+    }
+
+    .btn-call:hover {
+      background-color: #FFC000;
+    }
+
+    .btn-email {
+      border: 2px solid #D4AF37;
+      color: #b8972b;
+    }
+
+    .btn-email:hover {
+      background-color: #FFC000;
+      border-radius: 5px;
+      color: white;
+    }
+
+    .social-icon {
+      width: 100%;
+      height: 46px;
+      border-radius: 12px;
+      border: none;
+      background-color: #f5f5dc;
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 0 15px;
+    }
+
+    .social-icon:hover {
+      background-color: #FFC000;
+      color: black;
+    }
+
+    .nav-link:hover {
+      color: #D4AF37;
+    }
+
+    .g-map {
+      width: 100%;
+      height: 450px;
+      border: 0;
+      border-radius: 8px;
+    }
+
+    .hr {
+      border-bottom: 4px solid #e4e461;
+      margin-left: auto;
+      margin-right: auto;
+      width: 120px;
+      border-radius: 3px;
+    }
+
+    .scroll-to-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: #FFC000;
+      color: black;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 24px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .address-details {
+      font-family: sans-serif;
+    }
+
+    .scroll-to-top:hover {
+      cursor: pointer;
+    }
+
+    footer {
+      font-family: sans-serif;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="top"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#"><span>👑</span> Shree Residency</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Aboutus.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="Restaurant.html">Restaurant</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="display-4 fw-bold">Contact us</h1>
+      <p class="lead">We would love to hear from you!</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="container my-5">
+
+    <div class="container">
+      <div class="d-flex gap-4">
+        <!-- Form -->
+        <div class="flex-fill">
+          <div class="card shadow p-4 h-85">
+            <h4 class="mb-4">Send us a Message</h4>
+            <form>
+              <div class="row mb-3">
+                <div class="col">
+                  <input type="text" class="form-control" placeholder="Full Name" required>
+                </div>
+                <div class="col">
+                  <input type="email" class="form-control" placeholder="Email Address" required>
+                </div>
+              </div>
+              <div class="row mb-3">
+                <div class="col">
+                  <input type="text" class="form-control" placeholder="Phone Number">
+                </div>
+                <div class="col">
+                  <input type="text" class="form-control" placeholder="Subject">
+                </div>
+              </div>
+              <div class="mb-3">
+                <textarea class="form-control" rows="5" placeholder="Message" required></textarea>
+              </div>
+              <button class="btn btn-email px-4" type="submit"><i class="fa-solid fa-paper-plane"></i> Send
+                Message</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="flex-fill" style="max-width: 400px;">
+          <div class="card shadow p-4 h-100">
+            <div class="contact-item d-flex mb-3">
+              <i class="fa-solid fa-location-dot me-2 premium-icon"></i>
+              <div>
+                <div class="contact-title">
+                  <h4>Address</h4>
+                </div>
+                <div class="address-details">Shree Residency<br>779, Kizh Arunai Deepam Nagar,<br>Pallikondapattu
+                  Road,<br>Tiruvannamalai –
+                  606611.</div>
+              </div>
+            </div>
+
+            <div class="contact-item d-flex mb-3">
+              <i class="fa-solid fa-phone me-2 premium-icon"></i>
+              <div>
+                <div class="contact-title">
+                  <h4>Phone</h4>
+                </div>
+                <div class="address-details">G.K.Kumar, Owner +91-8925926006</div>
+                <div class="contact-sub">Available 24/7 for reservations</div>
+              </div>
+            </div>
+
+            <div class="contact-item d-flex mb-3">
+              <i class="fa-solid fa-envelope me-2 premium-icon"></i>
+              <div>
+                <div class="contact-title">
+                  <h4>Email</h4>
+                </div>
+                <div><a href="mailto:info@shreeresidency.com">info@shreeresidency.com</a></div>
+                <div class="contact-sub">We'll respond within 24 hours</div>
+              </div>
+            </div>
+
+            <div class="contact-item d-flex mb-3">
+              <i class="fa-solid fa-clock me-2 premium-icon"></i>
+              <div>
+                <div class="contact-title">
+                  <h4 class="address-details">Reception Hours</h4>
+                </div>
+                <div>Mon - Fri: 9:00 AM - 6:00 PM</div>
+                <div class="contact-sub">Front desk always available</div>
+              </div>
+            </div>
+
+            <h5 class="mt-3">Follow Us</h5>
+            <button class="social-icon"><i class="fab fa-facebook-f"></i>&nbsp;&nbsp;Facebook</button>
+            <button class="social-icon"><i class="fab fa-instagram"></i>&nbsp;&nbsp;Instagram</button>
+            <button class="social-icon"><i class="fab fa-twitter"></i>&nbsp;&nbsp;Twitter</button>
+            <button class="social-icon"><i class="fab fa-youtube"></i>&nbsp;&nbsp;YouTube</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Google Map -->
+    <section class="my-5 btn-icon">
+      <div class="container">
+        <h4 class="text-center hr">Find Us on Map</h4>
+        <p class="text-center">Located in the heart of spiritual Tiruvannamalai</p>
+        <div class="g-map d-flex justify-content-center">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d24655.14789415023!2d79.047184!3d12.2258216!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bacbfa487c39501%3A0x6c457e99f2d4bb1a!2sShree%20Residency!5e1!3m2!1sen!2sin!4v1759073051751!5m2!1sen!2sin"
+            width="80%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Assistance -->
+    <section class="text-center py-5 bg-light">
+      <h4>Need Immediate Assistance?</h4>
+      <p>Our team is here to help you 24/7</p>
+      <a href="tel:+918925926006" class="btn btn-call me-2 btn-lg">
+        <i class="fas fa-phone-alt fa-sm"></i>&nbsp;Call Now</a>
+      <a href="mailto:info@shreeresidency.com" class="btn btn-email btn-lg">
+        <i class="fas fa-envelope fa-sm"></i>&nbsp;Email Us</a>
+    </section>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-light pt-5 pb-3" style="background-color: #1f3a56;">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3"><span>👑</span> Shree Residency</h5>
+          <p>Your home in the divine land of Tiruvannamalai.<br>Experience luxury, comfort, and spiritual serenity.</p>
+          <div class="d-flex gap-3">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-light text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Booking</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Restaurant</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Contact Info</h5>
+          <p><i class="fas fa-map-marker-alt fa-sm text-warning"></i> 779, Kizh Arunai Deepam Nagar, Pallikondapattu
+            Road, Tiruvannamalai</p>
+          <p><i class="fas fa-phone-alt fa-sm text-warning"></i> G.K.Kumar, Owner +918925926006</p>
+          <p><i class="fas fa-envelope fa-sm text-warning"></i> info@shreeresidency.com</p>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Facilities</h5>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-check fa-sm text-warning"></i> Free Breakfast</li>
+            <li><i class="fas fa-check fa-sm text-warning"></i> Free WiFi</li>
+            <li><i class="fas fa-check fa-sm text-warning"></i> TV</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-light mt-4">
+      <div class="text-center small">© 2025 Shree Residency. All rights reserved. | Designed by Techzen Tech</div>
+    </div>
+  </footer>
+
+  <a href="#top" class="scroll-to-top">↑</a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
